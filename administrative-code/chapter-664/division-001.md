@@ -1,0 +1,19 @@
+## Department of Agriculture
+
+### Oregon Clover Seed Commission - Chapter 664
+
+#### Division 1 PROCEDURAL RULES
+
+664-001-0000 Notice of Intended Rulemaking
+
+To provide a reasonable opportunity for interested persons to be notified of the Commission’s proposed administrative rulemaking actions, the Commission shall give notice of its proposed adoption, amendment or repeal of any administrative rule in the following manner: (1) By causing the notice to be published in the Secretary of State’s Bulletin, referred to in ORS 183.360, at least 21 days before the effective date of the proposed action; (2) By mailing a copy of the notice to persons on the Commission’s mailing list established pursuant to ORS 183.335(7) at least 28 days before the effective date of the proposed action; and (3) By mailing a copy of the notice to county extension agents, the Associated Press, the Capital Press and other known news or industry publications that reasonably would be viewed by persons that might be affected by the proposed actions.
+
+To provide a reasonable opportunity for interested persons to be notified of the Commission’s proposed administrative rulemaking actions, the Commission shall give notice of its proposed adoption, amendment or repeal of any administrative rule in the following manner:
+
+(1) By causing the notice to be published in the Secretary of State’s Bulletin, referred to in ORS 183.360, at least 21 days before the effective date of the proposed action;
+
+(2) By mailing a copy of the notice to persons on the Commission’s mailing list established pursuant to ORS 183.335(7) at least 28 days before the effective date of the proposed action; and
+
+(3) By mailing a copy of the notice to county extension agents, the Associated Press, the Capital Press and other known news or industry publications that reasonably would be viewed by persons that might be affected by the proposed actions.
+
+Statutory/Other Authority: ORS 576.305(12) Statutes/Other Implemented: ORS 183.341(4) History: CC 1-1995, f. & cert. ef. 7-5-95 CC 5-1991, f. & cert. ef. 9-17-91 CC 1-1991(Temp), f. & cert. ef. 5-15-91
