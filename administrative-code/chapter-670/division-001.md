@@ -1,0 +1,27 @@
+## Department of Agriculture
+
+### Oregon Blueberry Commission - Chapter 670
+
+#### Division 1 PROCEDURAL RULES
+
+670-001-0000 Procedure for Notice of Intended Rulemaking
+
+Before adopting, amending or repealing any permanent rule, the Oregon Blueberry Commission will give notice of the intended action: (1) By causing the notice to be published in the Secretary of State’s Bulletin, referred to in ORS 183.360, at least 21 days before the effective date of the rule; (2) By mailing a copy of the notice to persons on the Oregon Blueberry Commission’s mailing list established pursuant to ORS 183.335(7) at least 28 days before the effective date of the rule; (3) By mailing a copy of the notice to the legislators specified in ORS 183.335(14) at least 49 days before the effective date of the rule; and (4) By mailing or furnishing a copy of the notice to: (a) The Associated Press; (b) Associations with an interest in a commission’s rulemaking and publications whose readers have an interest in commission’s activities; and (c) Newspapers in primary production regions of the commodities represented by the commission.
+
+Before adopting, amending or repealing any permanent rule, the Oregon Blueberry Commission will give notice of the intended action:
+
+(1) By causing the notice to be published in the Secretary of State’s Bulletin, referred to in ORS 183.360, at least 21 days before the effective date of the rule;
+
+(2) By mailing a copy of the notice to persons on the Oregon Blueberry Commission’s mailing list established pursuant to ORS 183.335(7) at least 28 days before the effective date of the rule;
+
+(3) By mailing a copy of the notice to the legislators specified in ORS 183.335(14) at least 49 days before the effective date of the rule; and
+
+(4) By mailing or furnishing a copy of the notice to:
+
+(a) The Associated Press;
+
+(b) Associations with an interest in a commission’s rulemaking and publications whose readers have an interest in commission’s activities; and
+
+(c) Newspapers in primary production regions of the commodities represented by the commission.
+
+Statutory/Other Authority: ORS 576.305 Statutes/Other Implemented: ORS 183.335 & 183.341(4) History: OBC 1-2001, f. & cert. ef. 3-21-01 OBC 1-1995, f. & cert. ef. 3-21-95, Renumbered from 670-010-0030 OBC 1-1986, f. 5-28-86, ef. 6-1-86
