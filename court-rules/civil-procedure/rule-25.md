@@ -1,0 +1,7 @@
+# A Real party in interest. Every action shall be prosecuted in the name of the real party in interest. An executor,
+
+A Real party in interest. Every action shall be prosecuted in the name of the real party in interest. An executor, administrator, guardian, conservator, bailee, trustee of an express trust, a party with whom or in whose name a contract has been made for the benefit of another, or a party authorized by statute may sue in that party's own name without joining the party for whose benefit the action is brought; and when a statute of this state so provides, an action for the use or benefit of another shall be brought in the name of the state. No action shall be dismissed on the ground that it is not prosecuted in the name of the real party in interest until a reasonable time has been allowed after objection for ratification of commencement of the action by, or joinder or substitution of, the real party in interest; and such ratification, joinder, or substitution shall have the same effect as if the action had been commenced in the name of the real party in interest.
+
+B Partnerships and associations. Any partnership or other unincorporated association, whether organized for profit or not, may sue in any name which it has assumed and be sued in any name which it has assumed or by which it is known. Any member of the partnership or other unincorporated association may be joined as a party in an action against the partnership or unincorporated association.
+
+[CCP 12/2/78; amended by CCP 12/13/80]
