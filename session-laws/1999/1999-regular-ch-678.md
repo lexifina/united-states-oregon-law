@@ -1,0 +1,29 @@
+# Chapter 678, Oregon Laws 1999
+
+Chapter 678 Oregon Laws 1999
+
+Session Law
+
+AN ACT
+
+SB 5540
+
+Relating to the financial administration of the Commission for Women; appropriating money; limiting expenditures; and declaring an emergency.
+
+Be It Enacted by the People of the State of Oregon:
+
+SECTION 1. There is appropriated to the Commission for Women, for the biennium beginning July 1, 1999, out of the General Fund, the amount of $129,600.
+
+SECTION 2. Notwithstanding any other law, the amount of $53,038 is established for the biennium beginning July 1, 1999, as the maximum limit for payment of expenses from fees, moneys or other revenues, including Miscellaneous Receipts, but excluding lottery funds and federal funds, collected or received by the Commission for Women.
+
+SECTION 3. Notwithstanding any other law, all sections of this 1999 Act are subject to Oregon Department of Administrative Services rules related to allotting, controlling, and encumbering funds.
+
+SECTION 4. This 1999 Act being necessary for the immediate preservation of the public peace, health and safety, an emergency is declared to exist, and this 1999 Act takes effect July 1, 1999.
+
+Approved by the Governor July 14, 1999
+
+Filed in the office of Secretary of State July 14, 1999
+
+Effective date July 14, 1999
+
+__________
