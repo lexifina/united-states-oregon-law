@@ -1,0 +1,15 @@
+## Department of Transportation
+
+### Rail Division - Chapter 741
+
+#### Division 520 HAZARDOUS WASTE
+
+741-520-0020 Discharge Clean Up
+
+A transporter must clean up any hazardous waste discharge that occurs during transportation or take such action as may be required or approved by federal, state, or local officials so that the hazardous waste discharge no longer presents a hazard to human health or the environment. ORS 824.088 requires a railroad to notify the Director of Oregon Emergency Management of the Department of State Police in connection with an incident that occurs during the course of transporting hazardous materials. Hazardous wastes are a form of hazardous material, so all transporters must observe the reporting requirement in connection with incidents involving hazardous wastes. See also OAR chapter 340, division 108. NOTE: ORS 824.088 requires a railroad to notify the Administrator of the Emergency Management Division of the Department of Administrative Services in connection with an incident that occurs during the course of transporting hazardous materials. Hazardous wastes are a form of hazardous material, so all transporters must observe the reporting requirement in connection with incidents involving hazardous wastes. See also OAR chapter 340, division 108.
+
+A transporter must clean up any hazardous waste discharge that occurs during transportation or take such action as may be required or approved by federal, state, or local officials so that the hazardous waste discharge no longer presents a hazard to human health or the environment. ORS 824.088 requires a railroad to notify the Director of Oregon Emergency Management of the Department of State Police in connection with an incident that occurs during the course of transporting hazardous materials. Hazardous wastes are a form of hazardous material, so all transporters must observe the reporting requirement in connection with incidents involving hazardous wastes. See also OAR chapter 340, division 108.
+
+NOTE: ORS 824.088 requires a railroad to notify the Administrator of the Emergency Management Division of the Department of Administrative Services in connection with an incident that occurs during the course of transporting hazardous materials. Hazardous wastes are a form of hazardous material, so all transporters must observe the reporting requirement in connection with incidents involving hazardous wastes. See also OAR chapter 340, division 108.
+
+Statutory/Other Authority: ORS 823.011 & 824.086 Statutes/Other Implemented: ORS 824.090 History: RS 1-1997, f. & cert. ef. 6-27-97 RS 2-1996, f. & cert. ef. 3-14-96, Renumbered from 860-046-0930 PUC 8-1984, f. & ef. 4-12-84, Order No. 84-272
