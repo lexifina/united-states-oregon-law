@@ -1,0 +1,49 @@
+## Water Resources Department
+
+### Chapter 690
+
+#### Division 80 PROGRAMS FOR AND WITHDRAWALS FROM CONTROL AND USE OF STATE’S WATER RESOURCES
+
+690-080-0010 Resume of Withdrawals by the Water Resources Commission of Unappropriated Water From Future Appropriation
+
+(1) Under the provisions of ORS 536.410, the Water Resources Commission may withdraw unappropriated waters from further appropriation. While an order of withdrawal is in effect, no applications for permits to appropriate the waters withdrawn may be received for filing by the Water Resources Director. (2) The waters of the streams and lakes listed below have been withdrawn by order of the Water Resources Commission: (a) Church Lake: WRB 31, f. 5-7-65; WRD 5, f. 6-15-77; Rescinded by WRD 14-1988, f. 8-11-88; (b) Deschutes River Basin — Trout Creek: WRD 8-1980, f. 11-24-80; (c) Elk Creek: WRD 8-1985, f. 8-2-85; (d) Fort Rock Basin: WRD 3-1987, f. 3-13-87; Repealed by WRD 2-1990, f. 2-23-90; (e) Goose & Summer Lakes Basin — Dutchy Lake:WRB 31, f. 5-7-65; WRD 5, f. 6-15-77; Rescinded by WRD 14-1988, f. 8-11-88; (f) Hood River Basin: (A) Priest Rapids Aquifer: WRD 4-1988, f. 5-17-88; (B) Pomona Aquifer: WRD 4-1988, f. 5-17-88. (g) No Name Lake & Tributaries: WRB 31, f. 5-7-65; WRD 5, f. 6-15-77; Rescinded by WRD 14-1988, f. 8-11-88; (h) Roberts Creek: WRD 8-1985, f. 8-2-85; (i) Thomas Creek & Tributaries: WRB 31, f. 5-7-65; WRD 5, f. 6-15-77; Rescinded by WRD 14-1988, f. 8-11-88; (j) Umpqua River Basin: (A) South Umpqua River: WRD 4-1985, f. 5-15-85; (B) Lookingglass Creek: WRD 9-1985, f. 8-2-85; (C) Umatilla River: WRD 14-1985, f. 12-20-85. (k) Walla Walla River: WRD 1-1986, f. 2-20-86; (l) Willamette River System: WRB 32, f. 7-27-65.
+
+(1) Under the provisions of ORS 536.410, the Water Resources Commission may withdraw unappropriated waters from further appropriation. While an order of withdrawal is in effect, no applications for permits to appropriate the waters withdrawn may be received for filing by the Water Resources Director.
+
+(2) The waters of the streams and lakes listed below have been withdrawn by order of the Water Resources Commission:
+
+(a) Church Lake: WRB 31, f. 5-7-65; WRD 5, f. 6-15-77; Rescinded by WRD 14-1988, f. 8-11-88;
+
+(b) Deschutes River Basin — Trout Creek: WRD 8-1980, f. 11-24-80;
+
+(c) Elk Creek: WRD 8-1985, f. 8-2-85;
+
+(d) Fort Rock Basin: WRD 3-1987, f. 3-13-87; Repealed by WRD 2-1990, f. 2-23-90;
+
+(e) Goose & Summer Lakes Basin — Dutchy Lake:WRB 31, f. 5-7-65; WRD 5, f. 6-15-77; Rescinded by WRD 14-1988, f. 8-11-88;
+
+(f) Hood River Basin:
+
+(A) Priest Rapids Aquifer: WRD 4-1988, f. 5-17-88;
+
+(B) Pomona Aquifer: WRD 4-1988, f. 5-17-88.
+
+(g) No Name Lake & Tributaries: WRB 31, f. 5-7-65; WRD 5, f. 6-15-77; Rescinded by WRD 14-1988, f. 8-11-88;
+
+(h) Roberts Creek: WRD 8-1985, f. 8-2-85;
+
+(i) Thomas Creek & Tributaries: WRB 31, f. 5-7-65; WRD 5, f. 6-15-77; Rescinded by WRD 14-1988, f. 8-11-88;
+
+(j) Umpqua River Basin:
+
+(A) South Umpqua River: WRD 4-1985, f. 5-15-85;
+
+(B) Lookingglass Creek: WRD 9-1985, f. 8-2-85;
+
+(C) Umatilla River: WRD 14-1985, f. 12-20-85.
+
+(k) Walla Walla River: WRD 1-1986, f. 2-20-86;
+
+(l) Willamette River System: WRB 32, f. 7-27-65.
+
+Statutory/Other Authority: ORS 536 History: WRD 2-1990, f. & cert. ef. 2-23-90 WRD 3-1987, f. & cert. ef. 3-13-87 WRD 14-1988, f. & cert. ef. 8-11-88 WRD 14-1988, f. & cert. ef. 8-11-88 WRD 4-1988, f. 5-17-88, cert. ef. 5-13-88 WRD 1-1986, f. cert. ef. 2-20-86 WRD 14-1985, f. & cert. ef. 12-20-85 WRD 9-1985, f. & cert. ef. 8-2-85 WRD 8-1985, f. & cert. ef. 8-2-85 WRD 4-1985, f. & cert. ef. 5-15-85 WRD 8-1980, f. & cert. ef. 11-24-80 WRD 5-1977, f. & cert. ef. 6-15-77 WRB 32-1965, f. & cert. ef. 7-27-65 WRB 31-1965, f. & cert. ef. 5-7-65
