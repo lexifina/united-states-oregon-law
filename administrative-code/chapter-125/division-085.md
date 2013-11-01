@@ -1,0 +1,41 @@
+## Department of Administrative Services
+
+### Chapter 125
+
+#### Division 85 RECYCLING
+
+125-085-0000 State Recycling Program
+
+(1) The Department of Administrative Services shall operate the state agencies recycling program established under ORS 279 .560 by contracting with persons or firms for the collection, processing, and marketing of such recyclable products. Terms and conditions of such contract may include provisions for the following specifications: (a) The acceptable waste paper products for the collection may include: (A) White ledger or bond paper; (B) Stationery and letterheads; (C) Plain bond machine copies; (D) Computer printouts; (E) Envelopes; (F) Colored paper; (G) Newspapers; (H) Cardboard; (b) Other acceptable products for collection may include but are not limited to, plastic, glass and metal, as determined for acceptability by the Department's recycling program; (c) The collection schedule and the method of accounting for quantities collected; (d) The rates and the payment schedule. (2) In selecting contractors under section (1) of this rule, the Department may, under ORS 279 .015, and 279.835 to 279.855, give preference to nonprofit organizations which provide opportunity to persons with disabilities who reside in the State of Oregon, but awarding of contracts will be based on contractor's experience, capability and payment arrangements offered to the Department. (3) All inquiries concerning the Department's recycling program for state agencies and all collection accounting reports or other contact from contractors should be addressed to: State Recycling Coordinator, State Recycling Program, Facilities Division, Department of Administrative Services, 1225 Ferry Street S.E., Salem, Oregon 97310.
+
+(1) The Department of Administrative Services shall operate the state agencies recycling program established under ORS 279 .560 by contracting with persons or firms for the collection, processing, and marketing of such recyclable products. Terms and conditions of such contract may include provisions for the following specifications:
+
+(a) The acceptable waste paper products for the collection may include:
+
+(A) White ledger or bond paper;
+
+(B) Stationery and letterheads;
+
+(C) Plain bond machine copies;
+
+(D) Computer printouts;
+
+(E) Envelopes;
+
+(F) Colored paper;
+
+(G) Newspapers;
+
+(H) Cardboard;
+
+(b) Other acceptable products for collection may include but are not limited to, plastic, glass and metal, as determined for acceptability by the Department's recycling program;
+
+(c) The collection schedule and the method of accounting for quantities collected;
+
+(d) The rates and the payment schedule.
+
+(2) In selecting contractors under section (1) of this rule, the Department may, under ORS 279 .015, and 279.835 to 279.855, give preference to nonprofit organizations which provide opportunity to persons with disabilities who reside in the State of Oregon, but awarding of contracts will be based on contractor's experience, capability and payment arrangements offered to the Department.
+
+(3) All inquiries concerning the Department's recycling program for state agencies and all collection accounting reports or other contact from contractors should be addressed to: State Recycling Coordinator, State Recycling Program, Facilities Division, Department of Administrative Services, 1225 Ferry Street S.E., Salem, Oregon 97310.
+
+Statutory/Other Authority: ORS 276, 279 & 283 Statutes/Other Implemented: ORS 279.545, 279.550 & 279.560 History: DAS 2-2013, f. 10-28-13, cert. ef. 11-1-13 TPPSD 2-1994, f. 12-22-94, cert. ef. 1-1-95 GS 3-1983, f. & ef. 1-19-83
