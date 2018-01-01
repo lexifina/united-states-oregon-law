@@ -1,0 +1,33 @@
+## Oregon Health Authority
+
+### Health Licensing Office, Board of Certified Advanced Estheticians - Chapter 819
+
+#### Division 40 BOARD OF CERTIFIED ADVANCED ESTHETICIANS, FEES
+
+819-040-0005 Fees
+
+(1) An applicant or authorization holder is subject to provisions of OAR 331-010-0010 and 331-010-0020 regarding payment of fees, penalties and charges. (2) Fees established by the Health Licensing Office are as follows: (a) Application for Permanent Certification: $100. (b) Original Permanent Certification: $100 (c) Annual renewal: $100 (d) Delinquency fee: $30 for each year in an inactive status up to three years. (e) Replacement of certificate including name change: $25. (f) Duplicate certificate document: $25 per copy with maximum of three. (g) Affidavit of licensure: $50. (h) An additional $25 administrative processing fee will be assessed if a NSF or non-negotiable instrument is received for payment of fees, penalties and charges. Refer to OAR 331-010-0010. (i) Information packets: $10
+
+(1) An applicant or authorization holder is subject to provisions of OAR 331-010-0010 and 331-010-0020 regarding payment of fees, penalties and charges.
+
+(2) Fees established by the Health Licensing Office are as follows:
+
+(a) Application for Permanent Certification: $100.
+
+(b) Original Permanent Certification: $100
+
+(c) Annual renewal: $100
+
+(d) Delinquency fee: $30 for each year in an inactive status up to three years.
+
+(e) Replacement of certificate including name change: $25.
+
+(f) Duplicate certificate document: $25 per copy with maximum of three.
+
+(g) Affidavit of licensure: $50.
+
+(h) An additional $25 administrative processing fee will be assessed if a NSF or non-negotiable instrument is received for payment of fees, penalties and charges. Refer to OAR 331-010-0010.
+
+(i) Information packets: $10
+
+Statutory/Other Authority: 676.615, 676.640, 676.655 & 676.592 Statutes/Other Implemented: 676.640, 676.655 & 676.592 History: BCAE 3-2017, amend filed 12/29/2017, effective 01/01/2018 BCAE 1-2017, f. & cert. ef. 1-3-17
