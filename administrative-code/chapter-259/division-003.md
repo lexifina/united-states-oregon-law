@@ -1,0 +1,13 @@
+## Department of Public Safety Standards and Training
+
+### Chapter 259
+
+#### Division 3 DECLARATORY RULINGS
+
+259-003-0015 Rules of Procedure
+
+Pursuant to the provisions of ORS 183.341, the Board and Department adopt the Attorney General's Model Rules of Procedure applicable to proceedings for agency declaratory rulings under the Administrative Procedures Act as amended and in effect July, 2014.
+
+Pursuant to the provisions of ORS 183.341, the Board and Department adopt the Attorney General's Model Rules of Procedure applicable to proceedings for agency declaratory rulings under the Administrative Procedures Act as amended and in effect July, 2014.
+
+Statutory/Other Authority: ORS 181A.410, ORS 703.230, ORS 703.465 & ORS 181A.870 Statutes/Other Implemented: ORS 181A.410, ORS 703.230, ORS 703.470, ORS 181A.630, ORS 181A.640, ORS 181A.650, ORS 181A.870 & ORS 181A.880 History: DPSST 4-2018, minor correction filed 02/09/2018, effective 02/09/2018 DPSST 23-2014, f. & cert. ef. 9-11-14 DPSST 4-2012, f. & cert. ef. 3-7-12 DPSST 13-2011, f. & cert. ef. 8-29-11 BPSST 3-1998, f. & cert. ef. 6-30-98 BPSST 1-1998, f. & cert. ef. 5-6-98 BPSST 2-1998(Temp), f. & cert. ef. 5-6-98 thru 6-30-98 Reverted to PS 2-1997, f. 3-20-97, cert. ef. 3-25-97 PS 10-1997(Temp), f. & cert. ef. 11-5-97 PS 2-1997, f. 3-20-97, cert. ef. 3-25-97 PS 1-1990, f. & cert. ef. 2-7-90 PS 1-1983, f. & ef. 12-15-83
