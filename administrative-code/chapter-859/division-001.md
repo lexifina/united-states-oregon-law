@@ -1,0 +1,55 @@
+## Psychiatric Security Review Board
+
+### Chapter 859
+
+#### Division 1 ADULT PSYCHIATRIC SECURITY REVIEW BOARD RULEMAKING PROCEDURE
+
+859-001-0005 Notice
+
+Prior to the adoption, amendment or repeal of any rule, the Psychiatric Security Review Board shall give notice of the intended action: (1) In the Secretary of State's Bulletin referred to in ORS 183.360 at least 21 days before the effective date of the rule; (2) By mailing a copy of the notice to persons on the PSRB's mailing list established pursuant to ORS 183.335(8) at least 28 days before the rule takes effect; (3) By mailing or furnishing a copy of the notice to Designated Legislators in accordance with ORS 183.335(15) at least 49 days before the rule takes effect; (4) By mailing or furnishing a copy of the notice to: (a) Associated Press; (b) Attorney General; (c) Attorneys for Adult Clients; (d) DHS/AMH PSRB Liaisons; (e) Disability Rights Oregon (DRO); (f) Oregon Association of Chiefs of Police (g) Oregon Criminal Defense Lawyers Association; (h) Oregon District Attorneys Association; (i) Oregon Psychiatric Association (j) Oregon Psychological Association (k) Oregon State Sheriff’s Association (l) OSH Consumer and Family Services; (m) PSRB Community Case Managers;
+
+Prior to the adoption, amendment or repeal of any rule, the Psychiatric Security Review Board shall give notice of the intended action:
+
+(1) In the Secretary of State's Bulletin referred to in ORS 183.360 at least 21 days before the effective date of the rule;
+
+(2) By mailing a copy of the notice to persons on the PSRB's mailing list established pursuant to ORS 183.335(8) at least 28 days before the rule takes effect;
+
+(3) By mailing or furnishing a copy of the notice to Designated Legislators in accordance with ORS 183.335(15) at least 49 days before the rule takes effect;
+
+(4) By mailing or furnishing a copy of the notice to:
+
+(a) Associated Press;
+
+(b) Attorney General;
+
+(c) Attorneys for Adult Clients;
+
+(d) DHS/AMH PSRB Liaisons;
+
+(e) Disability Rights Oregon (DRO);
+
+(f) Oregon Association of Chiefs of Police
+
+(g) Oregon Criminal Defense Lawyers Association;
+
+(h) Oregon District Attorneys Association;
+
+(i) Oregon Psychiatric Association
+
+(j) Oregon Psychological Association
+
+(k) Oregon State Sheriff’s Association
+
+(l) OSH Consumer and Family Services;
+
+(m) PSRB Community Case Managers;
+
+Statutory/Other Authority: ORS 161.387(1) Statutes/Other Implemented: ORS 161.387 History: PSRB 1-2018, minor correction filed 04/16/2018, effective 04/16/2018 PSRB 2-2014, f. & cert. ef. 12-18-14 PSRB 1-1995, f. & cert. ef. 1-11-95 PSRB 1-1985, f. 1-3-85, ef. 1-15-85
+
+859-001-0010 Cost of Administrative Rules
+
+Copies of administrative rules are available electronically at no charge on the Secretary of State’s website: http://sos.oregon.gov/archives/pages/oregon_administrative_rules.aspx. PSRB staff can also email copies of proposed administrative rules to interested parties.
+
+Copies of administrative rules are available electronically at no charge on the Secretary of State’s website: http://sos.oregon.gov/archives/pages/oregon_administrative_rules.aspx. PSRB staff can also email copies of proposed administrative rules to interested parties.
+
+Statutory/Other Authority: ORS 161 & 183 Statutes/Other Implemented: ORS 161.387 History: PSRB 2-2014, f. & cert. ef. 12-18-14 PSRB 1-1995, f. & cert. ef. 1-11-95 PSRB 1-1987, f. & ef. 2-4-87
