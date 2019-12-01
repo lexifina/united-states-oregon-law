@@ -1,0 +1,13 @@
+## Oregon Health Authority
+
+### Health Licensing Office - Chapter 331
+
+#### Division 850 DISCIPLINE AND ENFORCEMENT
+
+331-850-0010 Investigative Authority
+
+The Office may initiate and conduct investigations relating to the practice of sexual-abuse-specific treatment pursuant to ORS 676.608, and may take appropriate disciplinary action in accordance with the provisions of 675.385, 676.612 and 676.992.
+
+The Office may initiate and conduct investigations relating to the practice of sexual-abuse-specific treatment pursuant to ORS 676.608, and may take appropriate disciplinary action in accordance with the provisions of 675.385, 676.612 and 676.992.
+
+Statutory/Other Authority: ORS 676.560, ORS 676.565, ORS 675.360-675.410 & 2019 House Bill 2472 Statutes/Other Implemented: ORS 676.560, ORS 676.565, ORS 675.360-675.410 & 2019 House Bill 2472 History: HLO 10-2019, amend filed 08/30/2019, effective 12/01/2019 HLO 55-2018, minor correction filed 02/02/2018, effective 02/02/2018 HLO 4-2017, amend filed 12/04/2017, effective 01/01/2018 HLA 8-2014, f. 12-5-14, cert. ef. 1-1-15 HLA 2-2008, f. 5-27-08, cert. ef. 6-1-08 HLA 1-2008(Temp), f. 3-14-08, cert. ef. 3-15-08 thru 9-1-08
