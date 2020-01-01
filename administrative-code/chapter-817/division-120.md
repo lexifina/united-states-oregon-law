@@ -1,0 +1,19 @@
+## Oregon Health Authority
+
+### Health Licensing Office, Board of Cosmetology - Chapter 817
+
+#### Division 120 CODE OF PROFESSIONAL CONDUCT
+
+817-120-0005 Practice Standards
+
+(1) Authorization holders must adhere to all applicable Office laws and rules listed in ORS 676.560 to 676.660 and OAR Chapter 331 divisions 1 through 30. (2) Authorization holders must practice in a manner that safeguards the public's health, safety, and welfare. (3) An authorization holder is responsible for determining if any practice would be prohibited by law. (4) Services provided to clients by an authorization holder that are prohibited, unsafe, dangerous or causes harm may result in a violation of incompetence, negligence or unprofessional conduct pursuant to ORS 676.612(2)(j) and under Office rules.
+
+(1) Authorization holders must adhere to all applicable Office laws and rules listed in ORS 676.560 to 676.660 and OAR Chapter 331 divisions 1 through 30.
+
+(2) Authorization holders must practice in a manner that safeguards the public's health, safety, and welfare.
+
+(3) An authorization holder is responsible for determining if any practice would be prohibited by law.
+
+(4) Services provided to clients by an authorization holder that are prohibited, unsafe, dangerous or causes harm may result in a violation of incompetence, negligence or unprofessional conduct pursuant to ORS 676.612(2)(j) and under Office rules.
+
+Statutory/Other Authority: ORS 676.605, ORS 676.615 & ORS 690.165 Statutes/Other Implemented: ORS 676.605, ORS 676.615 & ORS 690.165 History: BOC 5-2019, amend filed 12/18/2019, effective 01/01/2020 BOC 1-2014, f. 2-27-14, cert. ef. 3-1-14 BOC 2-2012, f. 8-31-12, cert. ef. 9-1-12 BOC 1-2012(Temp), f. 3-1-12, cert. ef. 3-12-12 thru 9-1-12 BOC 4-2011(Temp), f. & cert. ef. 9-13-11 thru 3-11-12 BOC 1-2006, f. & cert. ef. 3-15-06 BOC 1-2004, f. 6-29-04, cert. ef. 7-1-04 Renumbered from 817-120-0010, BOC 1-2000, f. 5-12-00, cert. ef. 5-15-00 BH 1-1996, f. 5-31-95, cert. ef. 7-1-96 BH 3-1994, f. 6-23-94, cert. ef. 7-1-94 BH 1-1988, f. & cert. ef. 7-1-88
