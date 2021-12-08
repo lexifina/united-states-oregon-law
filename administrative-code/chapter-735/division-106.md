@@ -1,0 +1,15 @@
+## Department of Transportation
+
+### Driver and Motor Vehicle Services Division - Chapter 735
+
+#### Division 106 BRAKE SYSTEMS/FLUIDS/RELATED DEVICES
+
+735-106-0000 Motor Vehicle Brake Fluids
+
+(1) The Transportation Safety Office of the Oregon Department of Transportation (Transportation Safety) adopts Federal Motor Vehicle Safety Standard (FMVSS) Number 116, Motor Vehicle Brake Fluids, in regard to brake fluids for use in motor vehicles. This standard is as found in the Code of Federal Regulations, Title 49, Part 571. (2) Motor vehicle brake fluids in compliance with this rule constitutes “hydraulic brake fluid” for purposes of ORS 815.065 and 815.085.
+
+(1) The Transportation Safety Office of the Oregon Department of Transportation (Transportation Safety) adopts Federal Motor Vehicle Safety Standard (FMVSS) Number 116, Motor Vehicle Brake Fluids, in regard to brake fluids for use in motor vehicles. This standard is as found in the Code of Federal Regulations, Title 49, Part 571.
+
+(2) Motor vehicle brake fluids in compliance with this rule constitutes “hydraulic brake fluid” for purposes of ORS 815.065 and 815.085.
+
+Statutory/Other Authority: ORS 184.619, 815.030 & 815.065 Statutes/Other Implemented: ORS 815.065 History: DMV 43-2021, minor correction filed 12/08/2021, effective 12/08/2021 DMV 12-1994, f. & cert. ef. 10-6-94 MV 9-1986, f. & ef. 6-20-86, Renumbered from 735-163-0000
