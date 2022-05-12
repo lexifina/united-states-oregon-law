@@ -1,0 +1,15 @@
+## Employment Relations Board
+
+### Chapter 115
+
+#### Division 20 EXISTING LOCAL CHARTERS AND ORDINANCES
+
+115-020-0000 Method of Review
+
+(1) A determination under ORS 243.772 of whether local charters and ordinances conflict with the rights and duties established in ORS 243.650 through 243.809 will be made by the Board only after reviewing and hearing comments on such charters and ordinances at a public meeting. At least ten days public notice of such a meeting shall be given, setting forth the date, time and place of the meeting and the purpose for which it is called. (2) Anyone may petition the Board for a determination under section (1) of this rule. The petition shall state the name of the local government, the full text of the provision in the local charter or ordinance, and the date that the charter or ordinance was adopted. Upon receipt of such a valid petition, the Board shall conduct a public meeting in accordance with section (1) of this rule.
+
+(1) A determination under ORS 243.772 of whether local charters and ordinances conflict with the rights and duties established in ORS 243.650 through 243.809 will be made by the Board only after reviewing and hearing comments on such charters and ordinances at a public meeting. At least ten days public notice of such a meeting shall be given, setting forth the date, time and place of the meeting and the purpose for which it is called.
+
+(2) Anyone may petition the Board for a determination under section (1) of this rule. The petition shall state the name of the local government, the full text of the provision in the local charter or ordinance, and the date that the charter or ordinance was adopted. Upon receipt of such a valid petition, the Board shall conduct a public meeting in accordance with section (1) of this rule.
+
+Statutory/Other Authority: 240.086(3) & 243.766(7) Statutes/Other Implemented: ORS 183.341, 240 & 243 History: ERB 2-2022, minor correction filed 05/12/2022, effective 05/12/2022 ERB 4-2021, minor correction filed 09/27/2021, effective 09/27/2021 ERB 3-2016, f. 11-9-16, cert. ef. 2-1-17 ERB 1-1980, f. & ef. 1-9-80
