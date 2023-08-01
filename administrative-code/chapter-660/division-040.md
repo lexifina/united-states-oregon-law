@@ -1,0 +1,29 @@
+## Land Conservation and Development Department
+
+### Chapter 660
+
+#### Division 40 CERTIFICATION OR COPYING PUBLIC RECORDS
+
+660-040-0005 Public Records
+
+Pursuant to ORS 192.318 and 192.324, the Department: (1) May charge the following fees for certification or copying of any public records in the Department’s custody and not otherwise exempt from disclosure: (a) For each certification containing five pages or less — $5; (b) For each page of a certified document in excess of five pages — $0.25/pg; (c) For each page of an uncertified copy — $0.25/pg. (2) In addition to the charges prescribed in section (1) of this rule, an amount, as determined reasonable by the Director, to reimburse the Department for the actual cost of making the records available. (3) Shall make all public records of the Department, not otherwise exempt from disclosure by law, available for inspection and copying during regular business hours of the Department. (4) May condition the time and manner of inspection or copying as necessary under the circumstances to protect the records and to prevent interference with the regular discharge of the duties of the Commission, Department and its employes. (5) Shall post within public view the fee schedule for certification or copying of public records.
+
+Pursuant to ORS 192.318 and 192.324, the Department:
+
+(1) May charge the following fees for certification or copying of any public records in the Department’s custody and not otherwise exempt from disclosure:
+
+(a) For each certification containing five pages or less — $5;
+
+(b) For each page of a certified document in excess of five pages — $0.25/pg;
+
+(c) For each page of an uncertified copy — $0.25/pg.
+
+(2) In addition to the charges prescribed in section (1) of this rule, an amount, as determined reasonable by the Director, to reimburse the Department for the actual cost of making the records available.
+
+(3) Shall make all public records of the Department, not otherwise exempt from disclosure by law, available for inspection and copying during regular business hours of the Department.
+
+(4) May condition the time and manner of inspection or copying as necessary under the circumstances to protect the records and to prevent interference with the regular discharge of the duties of the Commission, Department and its employes.
+
+(5) Shall post within public view the fee schedule for certification or copying of public records.
+
+Statutory/Other Authority: ORS 183, ORS 192 & ORS 197 Statutes/Other Implemented: ORS 192.430 & ORS 192.440 History: LCDD 6-2023, minor correction filed 08/01/2023, effective 08/01/2023 LCD 12-1981, f. & ef. 12-15-81
