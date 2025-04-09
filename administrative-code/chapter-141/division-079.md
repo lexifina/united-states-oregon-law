@@ -1,0 +1,15 @@
+## Department of State Lands
+
+### Chapter 141
+
+#### Division 79 ELLIOTT STATE RESEARCH FOREST MANAGEMENT PLAN
+
+141-079-0001 Elliott State Research Forest - Forest Management Plan
+
+The 2024 Forest Management Plan for the Elliott State Research Forest, as promulgated by the State Land Board and the Department of State Lands, is hereby adopted by reference. [Publications: Publications referenced are available from the agency.]
+
+The 2024 Forest Management Plan for the Elliott State Research Forest, as promulgated by the State Land Board and the Department of State Lands, is hereby adopted by reference.
+
+[Publications: Publications referenced are available from the agency.]
+
+Statutory/Other Authority: Oregon Constitution, Article VIII, Section 5, ORS 273.041 & ORS 273.045 Statutes/Other Implemented: ORS 273.171 & ORS 530.450-530.520 History: DSL 2-2025, adopt filed 04/09/2025, effective 04/09/2025
