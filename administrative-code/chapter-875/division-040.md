@@ -1,0 +1,167 @@
+## Veterinary Medical Examining Board
+
+### Chapter 875
+
+#### Division 40 CERTIFIED EUTHANASIA TECHNICIANS
+
+875-040-0000 Certified Euthanasia Technicians (CETs)
+
+(1) Under ORS 475.190, Certified Euthanasia Technicians (CETs) may perform euthanasia or administer sodium pentobarbital as allowed under this Division. Under ORS 609.405, lethal injection of sodium pentobarbital or other substance(s) approved by the Oregon State Veterinary Medical Examining Board are the only approved methods for the euthanasia of injured, sick, homeless domestic pets and other animals by an animal control agency, humane society, or subcontractor thereof. (2) For the euthanasia process, CETs may administer only the following drugs: (a) Acepromazine (DEA Non-scheduled). (b) Butorphanol (DEA Schedule IV). (c) Diazepam/Midazolam (DEA Schedule IV). (d) Ketamine (DEA Schedule III). (e) Medetomidine (DEA Non-scheduled). (f) Sodium pentobarbital (DEA Schedule II). (g) Tiletamine and Zolazepam (Telazol) (DEA Schedule III). (h) Xylazine (DEA Non-scheduled). (3) CETs shall administer sedation and euthanasia drugs in conformance with any of these following guidelines: (a) The Association of Shelter Veterinarians (ASV) Guidelines for Standards of Care in Animal Shelters (Second Edition - December 2022); (b) Euthanasia of Shelter Animals, American Veterinary Medical Association (AVMA) Guidelines on Euthanasia of Animals (2020 edition); or (c) AVMA Guidelines on Depopulation of Animals (2019 edition). (4) The references above shall be used in conjunction with sedation protocols created by a veterinarian licensed with the OVMEB. (5) Unprofessional conduct for CETs includes, but is not limited to: (a) Handling animals in an inhumane manner or with unnecessary force . (b) Theft or diversion of legend or controlled drugs . (c) Improper use of sedation or euthanasia drugs. (d) Non-compliance with euthanasia protocols or guidelines. (e) Non-compliance with DEA regulations. (f) Non-compliance with proper drug storage. (g) Performing euthanasia or sedation outside the scope of the CET certification. (h) Any conduct described in ORS 686.130. (i) Gross negligence in the performance of duties as a CET. (j) A pattern, practice, or continuous course of negligence, ignorance, incompetence or inefficiency in practice as a CET. The incidents may be dissimilar. (k) Diagnosing, prescribing, or performing other activities that may be done only by a licensed veterinarian. (l) Failure to respond or appear as requested, without good cause, within the time required by the Board. (m) Failure to comply with any rule or order of the Board or as required by OAR 875-005-0010. (n) Altering or falsifying medical records. (o) Making a misrepresentation or omission on a certificate renewal application. (p) Violations of veterinary laws in other states that would constitute violations of Oregon law. (q) Violations of other laws that relate to the practice of veterinary medicine. (r) Failure without good cause to notify the Board within 15 days of a change in personal or business address and contact information. (s) Providing false, misleading, or deceptive information to the Board. (t) Failure to report unprofessional or prohibited conduct as described in ORS 676.150.
+
+(1) Under ORS 475.190, Certified Euthanasia Technicians (CETs) may perform euthanasia or administer sodium pentobarbital as allowed under this Division. Under ORS 609.405, lethal injection of sodium pentobarbital or other substance(s) approved by the Oregon State Veterinary Medical Examining Board are the only approved methods for the euthanasia of injured, sick, homeless domestic pets and other animals by an animal control agency, humane society, or subcontractor thereof.
+
+(2) For the euthanasia process, CETs may administer only the following drugs:
+
+(a) Acepromazine (DEA Non-scheduled).
+
+(b) Butorphanol (DEA Schedule IV).
+
+(c) Diazepam/Midazolam (DEA Schedule IV).
+
+(d) Ketamine (DEA Schedule III).
+
+(e) Medetomidine (DEA Non-scheduled).
+
+(f) Sodium pentobarbital (DEA Schedule II).
+
+(g) Tiletamine and Zolazepam (Telazol) (DEA Schedule III).
+
+(h) Xylazine (DEA Non-scheduled).
+
+(3) CETs shall administer sedation and euthanasia drugs in conformance with any of these following guidelines:
+
+(a) The Association of Shelter Veterinarians (ASV) Guidelines for Standards of Care in Animal Shelters (Second Edition - December 2022);
+
+(b) Euthanasia of Shelter Animals, American Veterinary Medical Association (AVMA) Guidelines on Euthanasia of Animals (2020 edition); or
+
+(c) AVMA Guidelines on Depopulation of Animals (2019 edition).
+
+(4) The references above shall be used in conjunction with sedation protocols created by a veterinarian licensed with the OVMEB.
+
+(5) Unprofessional conduct for CETs includes, but is not limited to:
+
+(a) Handling animals in an inhumane manner or with unnecessary force .
+
+(b) Theft or diversion of legend or controlled drugs .
+
+(c) Improper use of sedation or euthanasia drugs.
+
+(d) Non-compliance with euthanasia protocols or guidelines.
+
+(e) Non-compliance with DEA regulations.
+
+(f) Non-compliance with proper drug storage.
+
+(g) Performing euthanasia or sedation outside the scope of the CET certification.
+
+(h) Any conduct described in ORS 686.130.
+
+(i) Gross negligence in the performance of duties as a CET.
+
+(j) A pattern, practice, or continuous course of negligence, ignorance, incompetence or inefficiency in practice as a CET. The incidents may be dissimilar.
+
+(k) Diagnosing, prescribing, or performing other activities that may be done only by a licensed veterinarian.
+
+(l) Failure to respond or appear as requested, without good cause, within the time required by the Board.
+
+(m) Failure to comply with any rule or order of the Board or as required by OAR 875-005-0010.
+
+(n) Altering or falsifying medical records.
+
+(o) Making a misrepresentation or omission on a certificate renewal application.
+
+(p) Violations of veterinary laws in other states that would constitute violations of Oregon law.
+
+(q) Violations of other laws that relate to the practice of veterinary medicine.
+
+(r) Failure without good cause to notify the Board within 15 days of a change in personal or business address and contact information.
+
+(s) Providing false, misleading, or deceptive information to the Board.
+
+(t) Failure to report unprofessional or prohibited conduct as described in ORS 676.150.
+
+Statutory/Other Authority: ORS 686.210, ORS 686.120, ORS 686.130, ORS 686.132, ORS 686.150, ORS 686.160 & ORS 606.110 Statutes/Other Implemented: ORS 475 & ORS 686 History: VMEB 3-2024, minor correction filed 04/04/2024, effective 04/04/2024 VMEB 2-2024, amend filed 03/21/2024, effective 03/21/2024 VMEB 7-2021, amend filed 08/24/2021, effective 09/01/2021 VMEB 9-2018, minor correction filed 08/01/2018, effective 08/01/2018 VMEB 1-2012, f. & cert. ef. 6-25-12
+
+875-040-0010 Certification of Euthanasia Technicians
+
+(1) Applicants must first apply as a Certified Euthanasia Technician (CET) Intern in order to obtain the training required for a permanent CET certificate. CET Interns may not act independently but only under the immediate supervision of an Oregon CET or Oregon licensed veterinarian. The intern certificate will expire within one year of issue date and does not renew. (a) The Board may conduct background checks on applicants and certificate holders. Applicants and certificate holders shall be required to provide any police and court records for any arrests and convictions. (b) The applicant must be an employee or a volunteer at a humane society or animal control agency. (c) CET interns must pay an initial certification fee. (2) Upon completion of the requirements below to become a permanent CET, the intern may apply for a permanent certificate. (3) In order for a person to become a permanent CET, an application must include the following: (a) Documented evidence of completion of either requirement in (4) or evidence that applicant is exempt from those requirements as described in (5), and; (b) Submission of an evaluation verification form completed within the previous 12 months attesting that the applicant exhibits proficiency to perform euthanasia of domestic pets and other animals when observed by an Oregon licensed veterinarian within their organization while holding a valid CET intern certificate. The evaluation must be performed after completion of the requirements (4) or (5) of this rule. (c) The required documentation may be submitted by the intern, the supervising veterinarian, or the agency the CET intern certificate holder is an employee of, or volunteers with. (d) Applicants to become a permanent CET must pay a certification fee. (4) Unless exempt under (5), applicants to be a permanent CET must complete one of the following requirements to satisfy the requirement in (3)(a): (a) 15 hours of documented instruction, observation, and hands-on euthanasia training done with an Oregon licensed DVM or Oregon CET within the past 12 months; or (b) Completion of an OVMEB approved euthanasia course containing the following within the past 5 years. (A) 1 hour of Evidence-based euthanasia practices including the euthanasia process, patient selection, confirming correct patient for euthanasia, and record keeping practices. (B) 1 hour of Selection of and handling of syringes, needles and other medical equipment, and anatomical landmarks for injection by SQ and IM routes (C) 2 hours of Humane animal handling and restraint. (D) 1 hour of Humane euthanasia space and equipment (E) 2 hours of Pre-euthanasia drugs, including levels of consciousness, recordkeeping, oversight of drug, dosing, decision making, and routes of administration. (F) 1 hour of Sodium Pentobarbital including formulations, controlled drug status, pharmacology, dosing and labeled uses. (G) 1 hour of Appropriate routes of Sodium Pentobarbital including IV, IP, and IC. With emphasis on dosing, levels of consciousness in the patient, and appropriate level of consciousness for IC administration. (H) 1 hour of Verifying death and body disposal practices. (I) 1 hour of Human Safety including OSHA regulations, injury prevention, medical waste disposal, sanitation, and PPE. (J) 2 hours of Controlled Drug Logs and Federal LAWs, State Laws, Medical record keeping, Drug logs, drug log reconciliation, DEA, and veterinary oversight. (K) 1 hour of Compassion Fatigue and Stress (L) 1 hour of Owner-Intended Euthanasia practices and other species euthanasia. (5) An applicant to be a permanent CET is exempt from the training requirements in (4) if: (a) The applicant is: (i) a previously certified Oregon CET outside the 12-month window of reinstatement, (ii) a CET licensed in another state or territory of the United States, or (iii) an Oregon licensed CVT; and (b) Successfully passes a 30-question test provided by the OVMEB on the first attempt. (c) The applicant must still obtain an intern CET certificate and satisfy the requirements of (3)(b). (6) Upon separation from an organization, a CET will not euthanize animals until the person is employed by or is a volunteer at another approved agency, completed specific training in association with that agency, and the CET has notified the Board and is issued a new certificate. (a) Certificates are valid only for the agency at which the person is currently working. (b) The CET will notify the Board within 10 days of their separation from their organization. (7) If a CET is reemployed or volunteers within 12 months of holding a CET license, the CET may apply to the Board for reactivation of their certification. After a 12-month lapse, the person must become recertified as both an intern CET and a permanent CET as described above. (8) CET certificate holders will need to be recertified every 5 years in the form of a proficiency assessment done by an Oregon licensed veterinarian and submitted to the Board within 90 days of the CET certificate renewal. A failure to provide the proficiency assessment by the 90th day after renewal may result in revocation of the CET certificate. (9) All CET certificates expire on October 31st of each renewal cycle. (10) Certificate renewal fee shall be paid at each renewal. (11) Annual verification of employment or volunteer status must come directly from the organization the CET is employed or volunteers with. (12) Failure to renew or provide verification of employment or volunteer status will result in a lapse and euthanasia duties may not be conducted until the certificate is reinstated. (13) The Board may suspend, revoke, or otherwise discipline a CET Intern or permanent CET certificate holder for unprofessional conduct or non-compliance with applicable Board statutes and rules.
+
+(1) Applicants must first apply as a Certified Euthanasia Technician (CET) Intern in order to obtain the training required for a permanent CET certificate. CET Interns may not act independently but only under the immediate supervision of an Oregon CET or Oregon licensed veterinarian. The intern certificate will expire within one year of issue date and does not renew.
+
+(a) The Board may conduct background checks on applicants and certificate holders. Applicants and certificate holders shall be required to provide any police and court records for any arrests and convictions.
+
+(b) The applicant must be an employee or a volunteer at a humane society or animal control agency.
+
+(c) CET interns must pay an initial certification fee.
+
+(2) Upon completion of the requirements below to become a permanent CET, the intern may apply for a permanent certificate.
+
+(3) In order for a person to become a permanent CET, an application must include the following:
+
+(a) Documented evidence of completion of either requirement in (4) or evidence that applicant is exempt from those requirements as described in (5), and;
+
+(b) Submission of an evaluation verification form completed within the previous 12 months attesting that the applicant exhibits proficiency to perform euthanasia of domestic pets and other animals when observed by an Oregon licensed veterinarian within their organization while holding a valid CET intern certificate. The evaluation must be performed after completion of the requirements (4) or (5) of this rule.
+
+(c) The required documentation may be submitted by the intern, the supervising veterinarian, or the agency the CET intern certificate holder is an employee of, or volunteers with.
+
+(d) Applicants to become a permanent CET must pay a certification fee.
+
+(4) Unless exempt under (5), applicants to be a permanent CET must complete one of the following requirements to satisfy the requirement in (3)(a):
+
+(a) 15 hours of documented instruction, observation, and hands-on euthanasia training done with an Oregon licensed DVM or Oregon CET within the past 12 months; or
+
+(b) Completion of an OVMEB approved euthanasia course containing the following within the past 5 years.
+
+(A) 1 hour of Evidence-based euthanasia practices including the euthanasia process, patient selection, confirming correct patient for euthanasia, and record keeping practices.
+
+(B) 1 hour of Selection of and handling of syringes, needles and other medical equipment, and anatomical landmarks for injection by SQ and IM routes
+
+(C) 2 hours of Humane animal handling and restraint.
+
+(D) 1 hour of Humane euthanasia space and equipment
+
+(E) 2 hours of Pre-euthanasia drugs, including levels of consciousness, recordkeeping, oversight of drug, dosing, decision making, and routes of administration.
+
+(F) 1 hour of Sodium Pentobarbital including formulations, controlled drug status, pharmacology, dosing and labeled uses.
+
+(G) 1 hour of Appropriate routes of Sodium Pentobarbital including IV, IP, and IC. With emphasis on dosing, levels of consciousness in the patient, and appropriate level of consciousness for IC administration.
+
+(H) 1 hour of Verifying death and body disposal practices.
+
+(I) 1 hour of Human Safety including OSHA regulations, injury prevention, medical waste disposal, sanitation, and PPE.
+
+(J) 2 hours of Controlled Drug Logs and Federal LAWs, State Laws, Medical record keeping, Drug logs, drug log reconciliation, DEA, and veterinary oversight.
+
+(K) 1 hour of Compassion Fatigue and Stress
+
+(L) 1 hour of Owner-Intended Euthanasia practices and other species euthanasia.
+
+(5) An applicant to be a permanent CET is exempt from the training requirements in (4) if:
+
+(a) The applicant is: (i) a previously certified Oregon CET outside the 12-month window of reinstatement, (ii) a CET licensed in another state or territory of the United States, or (iii) an Oregon licensed CVT; and
+
+(b) Successfully passes a 30-question test provided by the OVMEB on the first attempt.
+
+(c) The applicant must still obtain an intern CET certificate and satisfy the requirements of (3)(b).
+
+(6) Upon separation from an organization, a CET will not euthanize animals until the person is employed by or is a volunteer at another approved agency, completed specific training in association with that agency, and the CET has notified the Board and is issued a new certificate.
+
+(a) Certificates are valid only for the agency at which the person is currently working.
+
+(b) The CET will notify the Board within 10 days of their separation from their organization.
+
+(7) If a CET is reemployed or volunteers within 12 months of holding a CET license, the CET may apply to the Board for reactivation of their certification. After a 12-month lapse, the person must become recertified as both an intern CET and a permanent CET as described above.
+
+(8) CET certificate holders will need to be recertified every 5 years in the form of a proficiency assessment done by an Oregon licensed veterinarian and submitted to the Board within 90 days of the CET certificate renewal. A failure to provide the proficiency assessment by the 90th day after renewal may result in revocation of the CET certificate.
+
+(9) All CET certificates expire on October 31st of each renewal cycle.
+
+(10) Certificate renewal fee shall be paid at each renewal.
+
+(11) Annual verification of employment or volunteer status must come directly from the organization the CET is employed or volunteers with.
+
+(12) Failure to renew or provide verification of employment or volunteer status will result in a lapse and euthanasia duties may not be conducted until the certificate is reinstated.
+
+(13) The Board may suspend, revoke, or otherwise discipline a CET Intern or permanent CET certificate holder for unprofessional conduct or non-compliance with applicable Board statutes and rules.
+
+Statutory/Other Authority: ORS 686.210 Statutes/Other Implemented: ORS 475 & ORS 686 History: VMEB 5-2025, amend filed 09/12/2025, effective 10/01/2025 VMEB 1-2025, amend filed 04/11/2025, effective 04/11/2025 VMEB 4-2024, amend filed 05/17/2024, effective 05/17/2024 VMEB 4-2023, temporary amend filed 12/13/2023, effective 12/13/2023 through 06/09/2024 VMEB 1-2023, amend filed 02/24/2023, effective 03/01/2023 VMEB 6-2021, amend filed 08/24/2021, effective 09/01/2021 VMEB 2-2012, f. & cert. ef. 6-25-12
