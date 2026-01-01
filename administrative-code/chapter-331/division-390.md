@@ -1,0 +1,27 @@
+## Oregon Health Authority
+
+### Health Licensing Office - Chapter 331
+
+#### Division 390 STANDARDS OF PRACTICE
+
+331-390-0010 STANDARDS OF PRACTICE, PROFESSIONAL AND ETHICAL RESPONSIBILITY
+
+(1) A licensed art therapist, licensed certified art therapist, and provisional licensed art therapist must: (a) Comply with all applicable client confidentiality laws; (b) Comply with all local, state and federal laws concerning the practice of art therapy; (c) Abide by Part 1 sections 1 and 2 of the ATCB Code of Ethics, Conduct, and Disciplinary Procedures (revised April 21, 2018); a copy of which is available from the Office; and (d) Abide by ORS 681.749 (2) and (3). (2) Licensees must show proof of valid license upon request or post the registration document in public view at the art therapist’s primary workplace. (3) A licensee must carry the license or post the official registration in plain view any time services are being provided. (4) Failure to comply with these standards constitutes unprofessional conduct, and a licensee engaging in such conduct may be subject to discipline under ORS 676.612.
+
+(1) A licensed art therapist, licensed certified art therapist, and provisional licensed art therapist must:
+
+(a) Comply with all applicable client confidentiality laws;
+
+(b) Comply with all local, state and federal laws concerning the practice of art therapy;
+
+(c) Abide by Part 1 sections 1 and 2 of the ATCB Code of Ethics, Conduct, and Disciplinary Procedures (revised April 21, 2018); a copy of which is available from the Office; and
+
+(d) Abide by ORS 681.749 (2) and (3).
+
+(2) Licensees must show proof of valid license upon request or post the registration document in public view at the art therapist’s primary workplace.
+
+(3) A licensee must carry the license or post the official registration in plain view any time services are being provided.
+
+(4) Failure to comply with these standards constitutes unprofessional conduct, and a licensee engaging in such conduct may be subject to discipline under ORS 676.612.
+
+Statutory/Other Authority: ORS 681.740-681.758, 2019 Senate Bill 29 & 2025 House Bill 3761 Statutes/Other Implemented: ORS 681.740-681.758, 2019 Senate Bill 29 & 2025 House Bill 3761 History: HLO 3-2025, amend filed 12/05/2025, effective 01/01/2026 HLO 9-2019, adopt filed 08/28/2019, effective 12/01/2019
