@@ -1,0 +1,125 @@
+## Oregon Medical Board
+
+### Chapter 847
+
+#### Division 5 FEES
+
+847-005-0005 Licensure Fees
+
+(1) Doctor of Medicine (MD) and Doctor of Osteopathic Medicine (DO) Licensing Fees: (a) Initial License Application — $375. (b) Registration: Active, Administrative Medicine, Inactive, Locum Tenens, Military/Public Health, Telemedicine, Telemonitoring and Teleradiology — $314/year. Per ORS 677.290(3), fee includes $10/year for the Oregon Health and Science University Library. On or after March 1, 2028 the fee is $375/year. (c) Registration: Emeritus — $50/year. (d) Limited License, SPEX/COMVEX, Visiting Professor, Fellow, Medical Faculty, Postgraduate Application and Registration — $185. On or after March 1, 2028 the fee is $222/year. (2) Acupuncture Licensing Fees: (a) Initial License Application — $245. (b) Registration: Active, Inactive, Locum Tenens and Military/Public Health — $201/year. On or after March 1, 2028 the fee is $242/year. (c) Registration: Emeritus — $50/year. (d) Limited License, Visiting Professor, Pending Examination Application and Registration — $75. On or after March 1, 2028 the fee is $90/year. (3) Physician Associate Licensing Fees: (a) Initial License Application — $245. (b) Registration: Active, Inactive, Locum Tenens, Military/Public Health, and Telemedicine — $239/year. On or after March 1, 2028 the fee is $287/year. (c) Registration: Emeritus — $50/year. (d) Limited License, Pending Examination Application and Registration — $75. On or after March 1, 2028 the fee is $90/year. (4) Doctor of Podiatric Medicine Licensing Fees: (a) Initial Application — $340. (b) Registration: Active, Administrative Medicine, Inactive, Locum Tenens, Military/Public Health, Telemedicine and Telemonitoring — $304/year. On or after March 1, 2028 the fee is $365/year. (c) Registration: Emeritus — $50/year. (d) Limited License, Postgraduate Application and Registration — $185. On or after March 1, 2028 the fee is $222/year. (5) Other Application or Licensing Fees: (a) Reactivation Application Fee — $50. (b) Electronic Prescription Drug Monitoring Program — $35/year. Per ORS 431A.850-431A.895, fee is assessed to licensees authorized to prescribe or dispense controlled substances in Oregon for the purpose of creating and maintaining the Prescription Drug Monitoring Program administered by the Oregon Health Authority. (c) Workforce Data Fee — $4/year. Per ORS 676.410, fee is assessed for the purpose of creating and maintaining a healthcare workforce data base administered by the Oregon Health Authority. (d) Criminal Records Check Fee — $52. Per ORS 181A.195(9)(e), fee is the actual cost of acquiring and furnishing criminal offender information. (e) Health Professionals’ Services Program Fee — $25/year. Fee is assessed to sustain the Health Professionals’ Services Program. (6) Delinquent Registration Renewals: (a) Delinquent MD/DO Registration Renewal — $195. (b) Delinquent Acupuncture Registration Renewal — $80. On or after March 1, 2028 the fee is $96/year. (c) Delinquent Physician Associate Registration Renewal — $80. On or after March 1, 2028 the fee is $96/year. (d) Delinquent Doctor of Podiatric Medicine Registration Renewal — $195. (7) All Board fees and fines are non-refundable and non-transferable. (8) Registration fees in this rule and other fees described in section (5)(b), (5)(c), and (5)(e) for Active, Administrative Medicine, Inactive, Locum Tenens, Military/Public Health, Telemedicine, Telemonitoring and Teleradiology statuses are collected biennially except where noted in OAR chapter 847. (9) Five-needle protocol (5NP) Technician Fees: (a) Application & Registration — $100. (b) Renewal Registration: Active — $50/year. (c) 5NP applicants and technicians are exempt from fees outlined in other sections of this rule, except for the Criminal Records Check Fee in section (5)(d).
+
+(1) Doctor of Medicine (MD) and Doctor of Osteopathic Medicine (DO) Licensing Fees:
+
+(a) Initial License Application — $375.
+
+(b) Registration: Active, Administrative Medicine, Inactive, Locum Tenens, Military/Public Health, Telemedicine, Telemonitoring and Teleradiology — $314/year. Per ORS 677.290(3), fee includes $10/year for the Oregon Health and Science University Library. On or after March 1, 2028 the fee is $375/year.
+
+(c) Registration: Emeritus — $50/year.
+
+(d) Limited License, SPEX/COMVEX, Visiting Professor, Fellow, Medical Faculty, Postgraduate Application and Registration — $185. On or after March 1, 2028 the fee is $222/year.
+
+(2) Acupuncture Licensing Fees:
+
+(a) Initial License Application — $245.
+
+(b) Registration: Active, Inactive, Locum Tenens and Military/Public Health — $201/year. On or after March 1, 2028 the fee is $242/year.
+
+(c) Registration: Emeritus — $50/year.
+
+(d) Limited License, Visiting Professor, Pending Examination Application and Registration — $75. On or after March 1, 2028 the fee is $90/year.
+
+(3) Physician Associate Licensing Fees:
+
+(a) Initial License Application — $245.
+
+(b) Registration: Active, Inactive, Locum Tenens, Military/Public Health, and Telemedicine — $239/year. On or after March 1, 2028 the fee is $287/year.
+
+(c) Registration: Emeritus — $50/year.
+
+(d) Limited License, Pending Examination Application and Registration — $75. On or after March 1, 2028 the fee is $90/year.
+
+(4) Doctor of Podiatric Medicine Licensing Fees:
+
+(a) Initial Application — $340.
+
+(b) Registration: Active, Administrative Medicine, Inactive, Locum Tenens, Military/Public Health, Telemedicine and Telemonitoring — $304/year. On or after March 1, 2028 the fee is $365/year.
+
+(c) Registration: Emeritus — $50/year.
+
+(d) Limited License, Postgraduate Application and Registration — $185. On or after March 1, 2028 the fee is $222/year.
+
+(5) Other Application or Licensing Fees:
+
+(a) Reactivation Application Fee — $50.
+
+(b) Electronic Prescription Drug Monitoring Program — $35/year. Per ORS 431A.850-431A.895, fee is assessed to licensees authorized to prescribe or dispense controlled substances in Oregon for the purpose of creating and maintaining the Prescription Drug Monitoring Program administered by the Oregon Health Authority.
+
+(c) Workforce Data Fee — $4/year. Per ORS 676.410, fee is assessed for the purpose of creating and maintaining a healthcare workforce data base administered by the Oregon Health Authority.
+
+(d) Criminal Records Check Fee — $52. Per ORS 181A.195(9)(e), fee is the actual cost of acquiring and furnishing criminal offender information.
+
+(e) Health Professionals’ Services Program Fee — $25/year. Fee is assessed to sustain the Health Professionals’ Services Program.
+
+(6) Delinquent Registration Renewals:
+
+(a) Delinquent MD/DO Registration Renewal — $195.
+
+(b) Delinquent Acupuncture Registration Renewal — $80. On or after March 1, 2028 the fee is $96/year.
+
+(c) Delinquent Physician Associate Registration Renewal — $80. On or after March 1, 2028 the fee is $96/year.
+
+(d) Delinquent Doctor of Podiatric Medicine Registration Renewal — $195.
+
+(7) All Board fees and fines are non-refundable and non-transferable.
+
+(8) Registration fees in this rule and other fees described in section (5)(b), (5)(c), and (5)(e) for Active, Administrative Medicine, Inactive, Locum Tenens, Military/Public Health, Telemedicine, Telemonitoring and Teleradiology statuses are collected biennially except where noted in OAR chapter 847.
+
+(9) Five-needle protocol (5NP) Technician Fees:
+
+(a) Application & Registration — $100.
+
+(b) Renewal Registration: Active — $50/year.
+
+(c) 5NP applicants and technicians are exempt from fees outlined in other sections of this rule, except for the Criminal Records Check Fee in section (5)(d).
+
+Statutory/Other Authority: ORS 677.265, 181A.195, 431A.880, 676.410 & 677.488 Statutes/Other Implemented: ORS 677.265, 181A.195, 431A.880, 676.410, 677.290 & 677.488 History: OMB 12-2026, amend filed 07/07/2026, effective 07/07/2026 OMB 1-2026, amend filed 01/09/2026, effective 03/01/2026 OMB 9-2025, amend filed 07/10/2025, effective 07/10/2025 OMB 17-2024, amend filed 10/10/2024, effective 10/10/2024 OMB 11-2024, amend filed 04/09/2024, effective 07/01/2024 OMB 2-2022, amend filed 01/11/2022, effective 01/11/2022 OMB 2-2019, amend filed 07/24/2019, effective 07/24/2019 OMB 11-2016, f. & cert. ef. 10-7-16 OMB 4-2016, f. & cert. ef. 1-8-16 OMB 10-2014, f. & cert. ef. 4-9-14 OMB 26-2013, f. & cert. ef. 10-15-13 OMB 13-2013(Temp), f. 7-12-13, cert. ef. 7-15-13 thru 1-11-14 OMB 5-2013, f. & cert. ef. 4-5-13 OMB 27-2012(Temp), f. 10-12-12 thru 4-10-13 OMB 20-2012, f. & cert. ef. 8-3-12 OMB 9-2012(Temp), f. & cert. ef. 3-2-12 thru 8-29-12 OMB 3-2012, f. & cert. ef. 2-10-12 OMB 33-2011(Temp), f. 12-28-11, cert. ef. 1-1-12 thru 6-29-12 OMB 22-2011, f. & cert. ef. 10-18-11 OMB 18-2011(Temp), f. & cert. ef. 10-13-11 thru 4-10-12 OMB 10-2011(Temp), f. & cert. ef. 7-13-11 thru 1-4-12 BME 1-2010, f. & cert. ef. 1-26-10 BME 15-2009(Temp), f. & cert. ef. 9-11-09 thru 3-8-10 BME 1-2009, f. & cert. ef. 1-22-09 BME 15-2008, f. & cert. ef. 7-21-08 BME 1-2008, f. & cert. ef. 1-22-08 BME 1-2007, f. & cert. ef. 1-24-07 BME 15-2006, f. & cert. ef. 7-25-06 BME 6-2005, f. & cert. ef. 7-20-05 BME 17-2004, f. & cert. ef. 9-9-04 BME 16-2003, f. & cert. ef. 10-23-03 BME 8-2003, f. & cert. ef. 4-24-03 BME 10-2001, f. & cert. ef. 10-30-01 BME 6-2001(Temp), f. & cert. ef. 7-18-01 thru 11-30-01 BME 4-2000, f. & cert. ef. 2-22-00 BME 14-1999, f. & cert. ef. 10-28-99 BME 10-1999, f. 7-8-99, cert. ef. 8-3-99 BME 7-1999, f. & cert. ef. 4-22-99 BME 7-1998, f. & cert. ef. 7-22-98 ME 3-1997, f. & cert. ef. 11-3-97 ME 7-1996, f. & cert. ef. 10-29-96 ME 6-1995, f. & cert. ef. 7-28-95 ME 1-1994, f. & cert. ef. 1-24-94 ME 14-1993(Temp), f. & cert. ef. 11-1-93 ME 13-1993, f. & cert. ef. 11-1-93 ME 1-1993, f. & cert. ef. 1-29-93 ME 6-1992, f. & cert. ef. 5-26-92 ME 11-1991(Temp), f. & cert. ef. 10-21-91 ME 5-1991, f. & cert. ef. 7-24-91 ME 9-1990, f. & cert. ef. 8-2-90 ME 4-1990, f. & cert. ef. 4-25-90 ME 17-1989, f. & cert. ef. 10-20-89 ME 9-1989(Temp), f. & cert. ef. 8-1-89 ME 6-1989, f. & cert. ef. 4-27-89 ME 5-1989(Temp), f. & cert. ef. 2-16-89 ME 1-1989, f. & cert. ef. 1-25-89 ME 14-1988, f. & cert. ef. 10-20-88 ME 9-1988, f. & cert. ef. 8-5-88 ME 25-1987, f. & cert. ef. 11-5-87 ME 9-1987, f. & cert. ef. 4-28-87 ME 7-1987(Temp), f. & cert. ef. 1-26-87 ME 2-1987, f. & cert. ef. 1-10-87 ME 9-1986, f. & cert. ef. 7-31-86 ME 4-1986, f. & cert. ef. 4-23-86 ME 3-1986(Temp), f. & cert. ef. 4-23-86 ME 6-1985, f. & cert. ef. 7-30-85 ME 17-1984, f. & cert. ef. 11-5-84 ME 7-1984, f. & cert. ef. 1-26-84
+
+847-005-0008 Public Record Fees
+
+Many public records are available on the Oregon Medical Board’s website without charge; convenience copies of these records are available upon request for a set charge. Pursuant to ORS 192.324, public records fees reflect no more than the actual cost of producing and processing the public records request. (1) Licensee Information Request Charges: (a) Verification of Licensure — Individual Requests (1-4 licenses) — $10 per license. (b) Verification of Licensure — Multiple (5 or more licenses) — $7.50 per license. (c) Malpractice Report — Individual Requests — $10 per license. (2) Record Search Charges: If a request for records can be fulfilled using less than 30 minutes of staff time, there will be no charge for the service. (a) Clerical Staff — $25 per hour. (b) Managerial Staff — $40 per hour. (c) Professional Staff and Medical Director — $75 per hour. (d) The actual cost to the Board of time spent by the Board’s attorney in reviewing the public records, redacting material from the public records, and segregating the public records into exempt and nonexempt records. (3) Data Order Charges: (a) Standard Licensee Data Order — $75 each. (b) Custom Licensee Data Order — $75 + $40.00 per hour Administrative time. (c) Address Label Data — $50 each. (d) Malpractice Information Data — $75 each. (4) All Board fees are non-refundable and non-transferable. (5) The Board may waive or reduce fees for public records upon written request if the Board determines that making the record available primarily benefits the general public.
+
+Many public records are available on the Oregon Medical Board’s website without charge; convenience copies of these records are available upon request for a set charge. Pursuant to ORS 192.324, public records fees reflect no more than the actual cost of producing and processing the public records request.
+
+(1) Licensee Information Request Charges:
+
+(a) Verification of Licensure — Individual Requests (1-4 licenses) — $10 per license.
+
+(b) Verification of Licensure — Multiple (5 or more licenses) — $7.50 per license.
+
+(c) Malpractice Report — Individual Requests — $10 per license.
+
+(2) Record Search Charges: If a request for records can be fulfilled using less than 30 minutes of staff time, there will be no charge for the service.
+
+(a) Clerical Staff — $25 per hour.
+
+(b) Managerial Staff — $40 per hour.
+
+(c) Professional Staff and Medical Director — $75 per hour.
+
+(d) The actual cost to the Board of time spent by the Board’s attorney in reviewing the public records, redacting material from the public records, and segregating the public records into exempt and nonexempt records.
+
+(3) Data Order Charges:
+
+(a) Standard Licensee Data Order — $75 each.
+
+(b) Custom Licensee Data Order — $75 + $40.00 per hour Administrative time.
+
+(c) Address Label Data — $50 each.
+
+(d) Malpractice Information Data — $75 each.
+
+(4) All Board fees are non-refundable and non-transferable.
+
+(5) The Board may waive or reduce fees for public records upon written request if the Board determines that making the record available primarily benefits the general public.
+
+Statutory/Other Authority: ORS 677.265 Statutes/Other Implemented: ORS 677.265 & 192.324 History: OMB 13-2026, amend filed 07/07/2026, effective 07/07/2026 OMB 6-2023, amend filed 04/11/2023, effective 04/11/2023 OMB 2-2019, adopt filed 07/24/2019, effective 07/24/2019
