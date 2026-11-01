@@ -1,0 +1,31 @@
+## Oregon Health Authority
+
+### Health Licensing Office, Board of Licensed Dietitians - Chapter 834
+
+#### Division 40 FEES
+
+834-040-0000 Fees
+
+(1) Applicants and registrants are subject to the provisions of OAR 331-010-0010 and 331-010-0020 regarding the payment of fees, penalties and charges. (2) Fees established by the Office are as follows: (a) Application: $50; (b) Original license: $60 for one year; (c) Renewal of license: $60 for one year; (d) Other administrative fees: (A) Delinquency fee: $25 for each year in inactive status up to three years; (B) Replacement of license, including name change: $25; (C) An additional $25 administrative processing fee will be assessed if a NSF or non-negotiable instrument is received for payment of fees, penalties and charges. Refer to OAR 331-010-0010. (D) Affidavit of licensure: $50
+
+(1) Applicants and registrants are subject to the provisions of OAR 331-010-0010 and 331-010-0020 regarding the payment of fees, penalties and charges.
+
+(2) Fees established by the Office are as follows:
+
+(a) Application: $50;
+
+(b) Original license: $60 for one year;
+
+(c) Renewal of license: $60 for one year;
+
+(d) Other administrative fees:
+
+(A) Delinquency fee: $25 for each year in inactive status up to three years;
+
+(B) Replacement of license, including name change: $25;
+
+(C) An additional $25 administrative processing fee will be assessed if a NSF or non-negotiable instrument is received for payment of fees, penalties and charges. Refer to OAR 331-010-0010.
+
+(D) Affidavit of licensure: $50
+
+Statutory/Other Authority: ORS 676.605, 676.606, 676.607, 676.608, 676.615, 691.435, 691.445 & 691.465 Statutes/Other Implemented: ORS 691.435, 691.445, 691.465, 676.605, 676.606, 676.607, 676.608, 676.615 & OL 2011 Ch. 630 History: BELD 1-2026, amend filed 10/21/2026, effective 11/01/2026 BELD 2-2016, f. 2-18-16, cert. ef. 3-1-16 BELD 1-2015, f. & cert. ef. 6-29-15 BELD 1-2012, f. & cert. ef. 3-28-12
