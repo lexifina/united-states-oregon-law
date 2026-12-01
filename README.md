@@ -14,10 +14,10 @@ A first build of Oregon law as git: one file per provision, with the text publis
 | Folder | Law | Versions | History |
 | --- | --- | ---: | --- |
 | `constitution/` | Constitution of Oregon (1857, as amended) | 1 | Oldest version available (retrieved 2026-07-07 to 2026-10-24 (the Internet Archive capture day of each page)) |
-| `ors-163/` | ORS chapter 163: Offenses Against Persons | 1 | Oldest version available (retrieved 2026-07-07 to 2026-10-24 (the Internet Archive capture day of each page)) |
-| `ors-164/` | ORS chapter 164: Offenses Against Property | 1 | Oldest version available (retrieved 2026-07-07 to 2026-10-24 (the Internet Archive capture day of each page)) |
-| `ors-060/` | ORS chapter 60: Private Corporations | 1 | Oldest version available (retrieved 2026-07-07 to 2026-10-24 (the Internet Archive capture day of each page)) |
-| `ors-093/` | ORS chapter 93: Conveyancing and Recording | 1 | Oldest version available (retrieved 2026-07-07 to 2026-10-24 (the Internet Archive capture day of each page)) |
+| `code/ors-163/` | ORS chapter 163: Offenses Against Persons | 1 | Oldest version available (retrieved 2026-07-07 to 2026-10-24 (the Internet Archive capture day of each page)) |
+| `code/ors-164/` | ORS chapter 164: Offenses Against Property | 1 | Oldest version available (retrieved 2026-07-07 to 2026-10-24 (the Internet Archive capture day of each page)) |
+| `code/ors-060/` | ORS chapter 60: Private Corporations | 1 | Oldest version available (retrieved 2026-07-07 to 2026-10-24 (the Internet Archive capture day of each page)) |
+| `code/ors-093/` | ORS chapter 93: Conveyancing and Recording | 1 | Oldest version available (retrieved 2026-07-07 to 2026-10-24 (the Internet Archive capture day of each page)) |
 
 ## What it does not show
 
